@@ -4,7 +4,7 @@ const Footer = () => {
       <div className="max-w-4xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
         <div className="space-y-1">
           <p className="text-xl font-bold tracking-tight text-white">
-            Pieter Jan <span className="text-brand-orange">Uytterhoeven</span>
+            Pieter Jan Uytterhoeven
           </p>
           <div className="flex items-center gap-2 text-xs opacity-60">
             <span>&copy; {new Date().getFullYear()}</span>

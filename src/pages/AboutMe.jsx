@@ -43,11 +43,11 @@ const AboutMe = () => {
           </div>
         </div>
 
-        <div className="bg-slate-800 p-6 rounded-xl shadow-md border-l-4 border-brand-orange space-y-3">
+        <div className="bg-slate-800 p-6 rounded-xl shadow-md border-l-4 border-brand-blue space-y-3">
           <h3 className="text-lg font-bold text-brand-blue-light uppercase tracking-wider">Soft Skills</h3>
           <div className="flex flex-wrap gap-2 text-sm">
             {['Customer Relations', 'Communication', 'Problem Solving', 'Teamwork', 'Accuracy', 'Adaptability'].map(skill => (
-              <span key={skill} className="px-3 py-1 bg-orange-950/20 text-brand-orange rounded-md font-medium border border-brand-orange/20">{skill}</span>
+              <span key={skill} className="px-3 py-1 bg-slate-700 text-slate-300 rounded-md font-medium">{skill}</span>
             ))}
           </div>
         </div>
