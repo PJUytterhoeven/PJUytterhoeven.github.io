@@ -1,6 +1,9 @@
 import CaptainAlexImg from "../assets/CaptainAlexR.png";
 import FlappyBirdImg from "../assets/flappybirdR.png";
 import MathEmpireImg from "../assets/Math-EmpireR.png";
+import KVVRauwImg from "../assets/KVV_Rauw.png";
+import CurrencyImg from "../assets/CurrencyExchange.png";
+import FeestOpTafelImg from "../assets/FeestOpTafel.png"
 
 const Projects = () => {
   return (
@@ -11,11 +14,11 @@ const Projects = () => {
         <div className="bg-slate-800 rounded-xl p-8 shadow-lg border-t-4 border-brand-blue hover:shadow-2xl transition-all space-y-4 flex flex-col h-full">
           <img src={CaptainAlexImg} alt="Smart Agriculture Concept" className="w-full h-40 object-cover rounded-lg mb-4" />
           <div className="flex justify-between items-start">
-            <h3 className="text-2xl font-bold text-brand-blue-light">Smart Agriculture Concept</h3>
+            <h3 className="text-2xl font-bold text-brand-blue-light">Captain Alex</h3>
             <span className="bg-brand-blue/10 text-brand-blue text-xs font-bold px-2 py-1 rounded">IoT</span>
           </div>
           <p className="text-slate-300 text-sm leading-relaxed flex-grow">
-            Developed a concept using <strong>solar-powered IoT sensors</strong> to track soil health. Data is sent via SMS and analyzed by an AI system to provide advice to farmers in Tanzania without internet access.
+            Developed a smart agriculture Concept using <strong>solar-powered IoT sensors</strong> to track soil health. Data is sent via SMS and analyzed by an AI system to provide advice to farmers in Tanzania without internet access.
           </p>
           <div className="flex gap-2 pt-2">
             <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">IoT</span>
@@ -73,6 +76,7 @@ const Projects = () => {
 
         {/* Soccer Club Project */}
         <div className="bg-slate-800 rounded-xl p-8 shadow-lg border-t-4 border-brand-blue hover:shadow-2xl transition-all space-y-4 flex flex-col h-full">
+          <img src={KVVRauwImg} alt="Math-Empire" className="w-full h-40 object-cover rounded-lg mb-4" />
           <div className="flex justify-between items-start">
             <h3 className="text-2xl font-bold text-brand-blue-light">Soccer Club Web App</h3>
             <span className="bg-brand-blue/10 text-brand-blue text-xs font-bold px-2 py-1 rounded">Web Development</span>
@@ -86,14 +90,13 @@ const Projects = () => {
             <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">MySQL</span>
             <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">Role-Based Auth</span>
           </div>
-          <div className="flex flex-col gap-2 mt-4">
-            <button 
-              disabled
-              className="inline-block text-center bg-slate-700 text-slate-500 py-2 rounded-lg font-bold cursor-not-allowed text-sm"
-            >
-              In Development
-            </button>
-          </div>
+          <a
+            href="http://kvvrauwportaal.be/"
+            target="_blank"
+            className="inline-block text-center bg-brand-blue text-white py-2 rounded-lg font-bold hover:bg-brand-blue-dark transition-colors text-sm"
+          >
+            View More
+          </a>
         </div>
 
         {/* Math-Empire Project */}
@@ -120,13 +123,45 @@ const Projects = () => {
           </a>
         </div>
 
-        {/* Project Three Placeholder */}
-        <div className="border-2 border-dashed border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center text-center space-y-2 opacity-60">
-          <div className="w-12 h-12 bg-slate-800 rounded-full flex items-center justify-center text-gray-400">
-            <i className="fas fa-plus"></i>
+        {/* Currency Exchange App */}
+        <div className="bg-slate-800 rounded-xl p-8 shadow-lg border-t-4 border-brand-blue hover:shadow-2xl transition-all space-y-4 flex flex-col h-full">
+          <img src={CurrencyImg} alt="Math-Empire" className="w-full h-40 object-cover rounded-lg mb-4" />          
+          <div className="flex justify-between items-start">
+            <h3 className="text-2xl font-bold text-brand-blue-light">Currency Exchange App</h3>
+            <span className="bg-brand-blue/10 text-brand-blue text-xs font-bold px-2 py-1 rounded">Web Development</span>
           </div>
-          <h3 className="text-lg font-bold text-slate-500">Next Project</h3>
-          <p className="text-slate-500 text-xs italic">Currently in development...</p>
+          <p className="text-slate-300 text-sm leading-relaxed flex-grow">
+            Built a simple a simple currency conversion application built with .NET Core. It fetches live exchange rates from an API and allows users to convert between different currencies.
+          </p>
+          <div className="flex flex-wrap gap-2 pt-2">
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">.NET</span>
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">API</span>
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">C#</span>
+          </div>
+          <a
+            href="https://github.com/PJUytterhoeven/CurrencyExchangeApp"
+            target="_blank"
+            className="mt-4 inline-block text-center bg-gray-700 text-white py-2 rounded-lg font-bold hover:bg-gray-600 transition-colors text-sm"
+          >
+            View on GitHub
+          </a>
+        </div>
+
+        {/* Feest op tafel */}
+        <div className="bg-slate-800 rounded-xl p-8 shadow-lg border-t-4 border-brand-orange hover:shadow-2xl transition-all space-y-4 flex flex-col h-full">
+          <img src={FeestOpTafelImg} alt="Math-Empire" className="w-full h-40 object-cover rounded-lg mb-4" />
+          <div className="flex justify-between items-start">
+            <h3 className="text-2xl font-bold text-brand-blue-light">Feest Op Tafel</h3>
+            <span className="bg-brand-orange/10 text-brand-orange text-xs font-bold px-2 py-1 rounded">Design</span>
+          </div>
+          <p className="text-slate-300 text-sm leading-relaxed flex-grow">
+            Collaborated on a web application concept, focusing on the bridge between idea and execution. We delivered full modeling and technical documentation, providing a clear roadmap for the development team to build upon.
+          </p>
+          <div className="flex gap-2 pt-2">
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">Figma</span>
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">Analysis</span>
+            <span className="bg-slate-700 text-slate-400 px-2 py-1 rounded text-xs font-medium">Modeling</span>
+          </div>
         </div>
       </div>
     </div>
