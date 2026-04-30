@@ -2,6 +2,7 @@ import CV_English from '../assets/CV_English.pdf';
 import CV_Nederlands from '../assets/CV_Nederlands.pdf';
 import HoofdImg from '../assets/hoofd.jpg';
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const AboutMe = () => {
   const [activeLang, setActiveLang] = useState('EN');
@@ -26,7 +27,7 @@ const AboutMe = () => {
               I'm Pieter Jan Uytterhoeven, an Application Development student at Thomas More (2024-2027), focused on building software that solves real-world problems.
             </p>
             <p className="text-slate-300 leading-relaxed font-medium">
-              I work with languages like <strong>Java, Python, and C#</strong>. My goal is to apply my technical skills to create impactful IT solutions and contribute meaningfully to the tech industry.
+              I work with languages like <strong>Java, Python, and C#</strong>. My goal is to apply my technical skills to create impactful IT solutions and contribute meaningfully to the tech industry. I aspire to become a <strong>web developer</strong>, creating responsive and user-friendly web applications.
             </p>
           </div>
         </div>
@@ -92,6 +93,20 @@ const AboutMe = () => {
         </div>
       </section>
 
+      {/* Personal Section */}
+      <section className="space-y-6">
+        <h3 className="text-2xl font-bold text-brand-blue-light">Personal</h3>
+        <div className="space-y-4">
+          <h4 className="font-bold text-lg text-white">Hobbies & Interests</h4>
+          <p className="text-slate-300 leading-relaxed">
+            Beyond coding, I'm passionate about <strong>strategic games</strong>, particularly <strong>business simulators</strong> and complex strategy games. These games have taught me valuable lessons about decision-making, resource management, and long-term planning. I enjoy analyzing game mechanics and understanding how intricate systems work together, which has directly influenced my approach to software architecture and problem-solving.
+          </p>
+          <p className="text-slate-300 leading-relaxed">
+            My interest in strategic gaming helps me develop a comprehensive understanding of how complex systems function and makes me a better developer when designing applications that require careful system design and user interaction flows.
+          </p>
+        </div>
+      </section>
+
       {/* CV Preview Section */}
       <section className="space-y-6 pt-8 border-t border-slate-800">
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
@@ -132,6 +147,12 @@ const AboutMe = () => {
             className="w-full h-full border-none"
             title={`CV Preview ${activeLang}`}
           />
+        </div>
+
+        <div className="bg-slate-800 border-l-4 border-brand-blue rounded-lg p-4 text-slate-300 text-sm">
+          <p>
+            If the preview isn't loading properly, you can view the full CV <Link to="/cv" className="text-brand-orange hover:text-brand-orange-dark font-bold underline">here</Link>.
+          </p>
         </div>
       </section>
     </div>
